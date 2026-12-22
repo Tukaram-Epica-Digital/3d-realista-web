@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Órgano · demo de tejido</title>
+<style>
+html,body{margin:0;height:100%;background:#1d1026;color:#f5efe6;font:15px system-ui,sans-serif}
+#visor{position:fixed;inset:0}
+#carga{position:fixed;inset:0;display:grid;place-content:center;background:#1d1026;transition:opacity .5s}
+#carga.fuera{opacity:0;pointer-events:none}
+label{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);display:flex;gap:12px;align-items:center;white-space:nowrap}
+input{width:min(46vw,280px);height:44px;accent-color:#ff7a5c}
+</style>
+<div id="visor" role="img" aria-label="Órgano inventado en 3D con vasos y esferas dentro"></div>
+<label>Macizo <input id="ver" type="range" min="0" max="1" step=".01" aria-label="Transparencia del órgano"> Por dentro</label>
+<div id="carga" role="status">Cargando…</div>
+<script type="module" src="organo.js"></script>
+</html>

@@ -1,0 +1,8 @@
+HDRI de Poly Haven (https://polyhaven.com), licencia CC0 (dominio público):
+https://polyhaven.com/license
+
+- studio_small_09_1k.hdr  https://polyhaven.com/a/studio_small_09
+- photo_studio_01_1k.hdr  https://polyhaven.com/a/photo_studio_01
+- studio_small_03_1k.hdr  https://polyhaven.com/a/studio_small_03
+
+Resolución 1K (1024×512), formato Radiance .hdr.

@@ -1,0 +1,23 @@
+{
+  "name": "3d-realista-web",
+  "private": true,
+  "type": "module",
+  "description": "Motor y guía para hacer 3D realista en el navegador con three.js, WebGPU y HDRI",
+  "scripts": {
+    "dev": "serve . -l 3000",
+    "capturas": "node tools/capturas.mjs",
+    "modelo": "node tools/glb-preparar.mjs",
+    "vendor": "esbuild tools/three-entry.mjs --bundle --minify --format=esm --legal-comments=none --outfile=vendor/three.webgpu.min.js"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "playwright": "^1.66.1",
+    "serve": "^14.2.8",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0"
+  }
+}

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Render a máxima calidad · demo</title>
+<style>
+html,body{margin:0;height:100%;background:#0b0d11;color:#eee;font:15px system-ui,sans-serif}
+#visor{position:fixed;inset:0}
+#carga{position:fixed;inset:0;display:grid;place-content:center;gap:12px;background:#0b0d11;transition:opacity .5s}
+#carga i{display:block;width:240px;height:4px;background:#ff7a24;transform-origin:0 0;transform:scaleX(.02);transition:transform .3s}
+#carga.fuera{opacity:0;pointer-events:none}
+</style>
+<div id="visor"></div>
+<div id="carga" role="status"><span>Cargando…</span><i></i></div>
+<script type="module" src="demo.js"></script>
+</html>
